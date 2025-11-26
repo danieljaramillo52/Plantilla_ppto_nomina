@@ -1,3 +1,4 @@
+import config_path_routes
 import pandas as pd
 from loguru import logger
 import utils

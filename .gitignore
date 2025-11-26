@@ -1,4 +1,4 @@
-python-3.12.5-embed-amd64/
+python-3.12.5-emb/
 __pycache__/
 .vscode/
 *.pyc

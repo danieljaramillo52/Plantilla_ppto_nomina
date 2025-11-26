@@ -1,0 +1,12 @@
+colorama==0.4.6
+et_xmlfile==2.0.0
+loguru==0.7.3
+numpy==1.26.1 --only-binary :all
+openpyxl==3.1.2
+pandas==2.3.3 --only-binary :all
+python-dateutil==2.9.0.post0
+pytz==2025.2
+PyYAML==6.0.1
+six==1.17.0
+tzdata==2025.2
+win32_setctime==1.2.0
