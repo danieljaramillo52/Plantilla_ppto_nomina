@@ -1,0 +1,96 @@
+
+path_insumos: "Insumos/"
+
+sabana_ppto:
+  nom_base: Sabana de presupuesto.xlsx
+  nom_hoja: Driver
+  columnas_por_key:
+    Nro Ceco:
+      - "Nro Ceco"
+      - "Tipo de gasto"
+      - "Tipo"
+      - "Grupo Ceco"
+      - "Descripción Centro de Costos"
+      - "Gerencia"
+    Cuenta contable:
+      - "Cuenta contable"
+      - "Nro Sub"
+      - "Descripción Subconcepto"
+      - "Código Alterno Subconcepto"
+      - "Agrupa Subconcepto"
+    Of. Ventas:
+      - "Of. Ventas"
+      - "Agrupa Regional 2"
+      - "Descripción Of Ventas"
+
+base_ppto:
+  nom_base: Ppto salarial año.xlsx
+  columna_mes: "MES"
+  columnas_agrupacion: 
+   "OFICINA VENTAS" : "Of. Ventas"
+   "CENTRO DE COSTOS" : "Nro Ceco"
+   "MES" : "Mes"
+  columnas_por_valor:
+    Año: "Ppto 2025"
+    Nro Cpto: "10"
+    Descripción Concepto: "Personal"
+  cols_conceptos:
+   - "10102"
+   - "10103"
+   - "10104"
+   - "10106"
+   - "10107"
+   - "10111"
+   - "10112"
+   - "10113"
+   - "10115"
+   - "10116"
+   - "10117"
+   - "10118"
+   - "10124"
+   - "10125"
+   - "10127"
+   - "10128"
+   - "10129"
+   - "10131"
+   - "10133"
+   - "10134"
+   - "10140"
+   - "10178"
+   - "10182"
+   - "10183"
+   - "10184"
+   - "10186"
+  dict_cols_final: 
+    Año: "Año"
+    Nro Ceco: "Nro Ceco"
+    Descripción Centro de Costos: "Descripción Centro de Costos"
+    Nro Cpto: "Nro Cpto"
+    Descripción Concepto: "Descripción Concepto"
+    Nro Sub: "Nro Sub"
+    Descripción Subconcepto: "Descripción Subconcepto"
+    Cuenta contable: "Cuenta contable"
+    Código Alterno Subconcepto: "Código Alterno Subconcepto"
+    Agrupa Subconcepto: "Agrupa Subconcepto"
+    Of. Ventas: "Of. Ventas"
+    Descripción Of Ventas: "Descripción Of Ventas"
+    Agrupa Regional 2: "Agrupa Regional 2"
+    Tipo de gasto: "Tipo de gasto"
+    Tipo: "Tipo"
+    Grupo Ceco: "Grupo Ceco"
+    "1": "Enero"
+    "2": "Febrero"
+    "3": "Marzo"
+    "4": "Abril"
+    "5": "Mayo"
+    "6": "Junio"
+    "7": "Julio"
+    "8": "Agosto"
+    "9": "Septiembre"
+    "10": "Octubre"
+    "11": "Noviembre"
+    "12": "Diciembre"
+    Acumulado: "Acumulado"
+    Gerencia: "Gerencia"
+
+

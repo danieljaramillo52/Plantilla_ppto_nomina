@@ -1,0 +1,7 @@
+python-3.12.5-embed-amd64/
+__pycache__/
+.vscode/
+*.pyc
+Plantilla_ppto_nomina.rar
+*mp4
+Manual de usuario.docx
